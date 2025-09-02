@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | BLC Training Center</title>
+  <meta name="description" content="Centre de formation BLC : Anglais, Informatique et Esthétique" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="BLC logo" class="logo" />
+      <span class="brand-text">BLC Training Center</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="formations.html">Formations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="espace.html">Espace étudiant</a>
+      <a href="blog.html">Blog</a>
+      <a class="cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="container page">
+  <h1>Contact</h1>
+  <p>Une question ? Besoin d’un devis ou de vous inscrire ? Écrivez-nous.</p>
+  <form class="contact-form" name="contact" onsubmit="event.preventDefault(); alert('Message envoyé (démo) !');">
+    <div class="row">
+      <label>Nom complet
+        <input type="text" name="name" required />
+      </label>
+      <label>Email
+        <input type="email" name="email" required />
+      </label>
+    </div>
+    <label>Téléphone (WhatsApp)
+      <input type="tel" name="phone" />
+    </label>
+    <label>Formation souhaitée
+      <select name="course">
+        <option>Anglais</option>
+        <option>Informatique</option>
+        <option>Esthétique</option>
+      </select>
+    </label>
+    <label>Message
+      <textarea name="message" rows="6" required></textarea>
+    </label>
+    <button class="btn primary">Envoyer</button>
+  </form>
+
+  <div class="map">
+    <p><strong>Adresse :</strong> À renseigner</p>
+    <p><strong>WhatsApp :</strong> <a href="https://wa.me/243000000000" target="_blank" rel="noopener">+243 00 000 0000</a></p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <h4>BLC Training Center</h4>
+      <p>Formations en <strong>Anglais</strong>, <strong>Informatique</strong> et <strong>Esthétique</strong>.</p>
+      <p class="small">© <span id="year"></span> BLC. Tous droits réservés.</p>
+    </div>
+    <div>
+      <h4>Liens utiles</h4>
+      <ul class="list">
+        <li><a href="formations.html">Nos formations</a></li>
+        <li><a href="blog.html">Actualités</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list">
+        <li><a href="https://wa.me/243000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:contact@blc-training.com">contact@blc-training.com</a></li>
+        <li>Adresse : à renseigner</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

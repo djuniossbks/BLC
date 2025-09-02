@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formations | BLC Training Center</title>
+  <meta name="description" content="Centre de formation BLC : Anglais, Informatique et Esthétique" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="BLC logo" class="logo" />
+      <span class="brand-text">BLC Training Center</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="formations.html">Formations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="espace.html">Espace étudiant</a>
+      <a href="blog.html">Blog</a>
+      <a class="cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="container page">
+  <h1>Nos formations</h1>
+
+  <section id="anglais">
+    <h2>Anglais</h2>
+    <div class="grid-3">
+      <article class="course">
+        <h3>Débutant (A1-A2)</h3>
+        <ul>
+          <li>Durée : 8 semaines</li>
+          <li>Tarif : à partir de 120$</li>
+          <li>Objectif : bases de communication</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Intermédiaire (B1-B2)</h3>
+        <ul>
+          <li>Durée : 12 semaines</li>
+          <li>Tarif : à partir de 180$</li>
+          <li>Objectif : aisance à l’oral & écrit</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Prépa TOEFL/IELTS</h3>
+        <ul>
+          <li>Durée : 10 semaines</li>
+          <li>Tarif : à partir de 220$</li>
+          <li>Objectif : score certifiant</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="informatique">
+    <h2>Informatique</h2>
+    <div class="grid-3">
+      <article class="course">
+        <h3>Bureautique</h3>
+        <ul>
+          <li>Word, Excel, PowerPoint</li>
+          <li>Durée : 8 semaines</li>
+          <li>Tarif : 150$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Développement Web</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Durée : 12 semaines</li>
+          <li>Tarif : 250$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Réseaux & Maintenance</h3>
+        <ul>
+          <li>Réseaux de base, hardware</li>
+          <li>Durée : 10 semaines</li>
+          <li>Tarif : 230$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="esthetique">
+    <h2>Esthétique & Beauté</h2>
+    <div class="grid-3">
+      <article class="course">
+        <h3>Maquillage professionnel</h3>
+        <ul>
+          <li>Durée : 6 semaines</li>
+          <li>Tarif : 180$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Coiffure moderne</h3>
+        <ul>
+          <li>Durée : 8 semaines</li>
+          <li>Tarif : 200$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+      <article class="course">
+        <h3>Soins de beauté</h3>
+        <ul>
+          <li>Durée : 6 semaines</li>
+          <li>Tarif : 170$</li>
+        </ul>
+        <a class="btn small" href="contact.html">S’inscrire</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <h4>BLC Training Center</h4>
+      <p>Formations en <strong>Anglais</strong>, <strong>Informatique</strong> et <strong>Esthétique</strong>.</p>
+      <p class="small">© <span id="year"></span> BLC. Tous droits réservés.</p>
+    </div>
+    <div>
+      <h4>Liens utiles</h4>
+      <ul class="list">
+        <li><a href="formations.html">Nos formations</a></li>
+        <li><a href="blog.html">Actualités</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list">
+        <li><a href="https://wa.me/243000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:contact@blc-training.com">contact@blc-training.com</a></li>
+        <li>Adresse : à renseigner</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

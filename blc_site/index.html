@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accueil | BLC Training Center</title>
+  <meta name="description" content="Centre de formation BLC : Anglais, Informatique et Esthétique" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="BLC logo" class="logo" />
+      <span class="brand-text">BLC Training Center</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="formations.html">Formations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="espace.html">Espace étudiant</a>
+      <a href="blog.html">Blog</a>
+      <a class="cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Devenez prêt pour l’avenir</h1>
+        <p class="lead">Rejoignez BLC pour des formations certifiantes en <strong>Anglais</strong>, <strong>Informatique</strong> et <strong>Esthétique</strong>.</p>
+        <div class="actions">
+          <a class="btn primary" href="formations.html">Découvrir les formations</a>
+          <a class="btn outline" href="contact.html">S’inscrire maintenant</a>
+        </div>
+        <div class="stats">
+          <div><span class="count" data-target="200">0</span><small>+ Étudiants formés</small></div>
+          <div><span class="count" data-target="95">0</span><small>% de réussite</small></div>
+          <div><span class="count" data-target="3">0</span><small>Domaines clés</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="images/illustration-hero.svg" alt="Illustration apprentissage" />
+      </div>
+    </div>
+  </section>
+
+  <section class="tracks container">
+    <h2>Nos 3 parcours</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="images/eng.svg" alt="Anglais" />
+        <h3>Anglais</h3>
+        <p>Du niveau débutant à avancé. Préparation TOEFL/IELTS.</p>
+        <a class="link" href="formations.html#anglais">Voir les niveaux →</a>
+      </article>
+      <article class="card">
+        <img src="images/it.svg" alt="Informatique" />
+        <h3>Informatique</h3>
+        <p>Bureautique, développement web, réseaux & maintenance.</p>
+        <a class="link" href="formations.html#informatique">Voir les modules →</a>
+      </article>
+      <article class="card">
+        <img src="images/beauty.svg" alt="Esthétique" />
+        <h3>Esthétique</h3>
+        <p>Maquillage pro, coiffure, soins & hygiène.</p>
+        <a class="link" href="formations.html#esthetique">Voir les ateliers →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <h2>Ils nous font confiance</h2>
+      <div class="carousel" id="carousel">
+        <figure class="slide active">
+          <blockquote>“Excellente pédagogie, j’ai obtenu mon premier job grâce à la formation bureautique.”</blockquote>
+          <figcaption>— Sarah, Kinshasa</figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote>“En 4 mois, mon anglais est passé de A1 à B1 !”</blockquote>
+          <figcaption>— Junior, Matadi</figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote>“Les ateliers d’esthétique sont très pratiques et professionnels.”</blockquote>
+          <figcaption>— Grâce, Goma</figcaption>
+        </figure>
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <h4>BLC Training Center</h4>
+      <p>Formations en <strong>Anglais</strong>, <strong>Informatique</strong> et <strong>Esthétique</strong>.</p>
+      <p class="small">© <span id="year"></span> BLC. Tous droits réservés.</p>
+    </div>
+    <div>
+      <h4>Liens utiles</h4>
+      <ul class="list">
+        <li><a href="formations.html">Nos formations</a></li>
+        <li><a href="blog.html">Actualités</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list">
+        <li><a href="https://wa.me/243000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:contact@blc-training.com">contact@blc-training.com</a></li>
+        <li>Adresse : à renseigner</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
